@@ -1,0 +1,339 @@
+{
+  "file_name": "doc_00009.png",
+  "regions": [
+    {
+      "bbox": [
+        315,
+        721,
+        243,
+        10
+      ],
+      "class_id": 2,
+      "class_name": "Title",
+      "extra": null,
+      "description": null,
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        57,
+        685,
+        242,
+        22
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 2,
+        "cols": 8
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              0,
+              242,
+              22
+            ],
+            "text": "ON सा दी, ‏ی‎ OE SD\n‏كه‎ am ‏وم‎ नि",
+            "language": "ar"
+          }
+        ],
+        "count": 1
+      },
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        315,
+        660,
+        243,
+        32
+      ],
+      "class_id": 3,
+      "class_name": "List",
+      "extra": null,
+      "description": null,
+      "text": "۵۵ gutta ‏ے‎ ant pune ‏۷ق سو اوه ت‎ eee\neT Te\n‏7ت أسمیسرہ © وس‎ Soe",
+      "language": "et"
+    },
+    {
+      "bbox": [
+        57,
+        661,
+        243,
+        10
+      ],
+      "class_id": 2,
+      "class_name": "Title",
+      "extra": null,
+      "description": null,
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        315,
+        626,
+        242,
+        21
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 2,
+        "cols": 4
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              0,
+              242,
+              21
+            ],
+            "text": "مت جج جب ہسحمسے سس و مسیسشی جس\n‎aan या‏ کو ےھ ‎wy‏ بسکی سے",
+            "language": "ur"
+          }
+        ],
+        "count": 1
+      },
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        57,
+        590,
+        242,
+        33
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 2,
+        "cols": 8
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              11,
+              165,
+              22
+            ],
+            "text": "ےھ ٤١ے‏ ھ وتو ‎pe‏\n‎em‏ ہے کے فودل2ت سے ‎७‏",
+            "language": "ur"
+          }
+        ],
+        "count": 1
+      },
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        316,
+        602,
+        242,
+        10
+      ],
+      "class_id": 2,
+      "class_name": "Title",
+      "extra": null,
+      "description": null,
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        315,
+        566,
+        235,
+        10
+      ],
+      "class_id": 3,
+      "class_name": "List",
+      "extra": null,
+      "description": null,
+      "text": "Giles 2 a + oe @ Bee ‏سوسس کت ت‎ if",
+      "language": "en"
+    },
+    {
+      "bbox": [
+        315,
+        452,
+        241,
+        91
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 5,
+        "cols": 17
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              0,
+              241,
+              36
+            ],
+            "text": "ٗ ا گلاہ ‏ - و کے 3 جس\nدول سم ہہ ہے دا\nتاه یہ جا سر به دجم سح\n\nحا اعسوم اح لجسمو ل ل >>“ ا",
+            "language": "ur"
+          },
+          {
+            "bbox": [
+              84,
+              36,
+              154,
+              28
+            ],
+            "text": "سے سب سرسے سم کی سس\nاهورین ںا سے اہ دض",
+            "language": "ur"
+          },
+          {
+            "bbox": [
+              0,
+              55,
+              241,
+              36
+            ],
+            "text": "دنک ےمم دا یہ یہی\nسم سور بی ریہ\nہے گل 0000 ا وہ",
+            "language": "ur"
+          }
+        ],
+        "count": 3
+      },
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        57,
+        480,
+        239,
+        54
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 3,
+        "cols": 14
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              0,
+              239,
+              54
+            ],
+            "text": "‎गु‏ سس ا ‎Gi? exh‏ ا\nمسا سمس راومه\nحا .2 ‎aes ee‏ ہس سی\nسح مما سی سے سے اح\nسے سو ے ‎ee‏ سے ہے سو سد",
+            "language": "ur"
+          }
+        ],
+        "count": 1
+      },
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        56,
+        296,
+        244,
+        163
+      ],
+      "class_id": 3,
+      "class_name": "List",
+      "extra": null,
+      "description": null,
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        315,
+        296,
+        244,
+        137
+      ],
+      "class_id": 3,
+      "class_name": "List",
+      "extra": null,
+      "description": null,
+      "text": "7",
+      "language": "Unknown"
+    },
+    {
+      "bbox": [
+        351,
+        228,
+        81,
+        14
+      ],
+      "class_id": 2,
+      "class_name": "Title",
+      "extra": null,
+      "description": null,
+      "text": null,
+      "language": null
+    },
+    {
+      "bbox": [
+        57,
+        102,
+        501,
+        75
+      ],
+      "class_id": 4,
+      "class_name": "Table",
+      "extra": {
+        "rows": 6,
+        "cols": 25
+      },
+      "description": {
+        "type": "Table",
+        "cells": [
+          {
+            "bbox": [
+              0,
+              0,
+              501,
+              26
+            ],
+            "text": "a Naan ‏مس‎",
+            "language": "so"
+          },
+          {
+            "bbox": [
+              0,
+              28,
+              501,
+              47
+            ],
+            "text": "_ 0 eS OO",
+            "language": "de"
+          }
+        ],
+        "count": 2
+      },
+      "text": null,
+      "language": null
+    }
+  ]
+}
